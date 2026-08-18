@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currency Converter</title>
+    <!-- CSS Link (Aapki CSS file ka exact naam style.css hona chahiye) -->
+    <link rel="stylesheet" href="style.css" />
+    <!-- FontAwesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="nav-left">
+            <div class="navbar-brand">
+                <i class="fa-solid fa-coins"></i>
+                <span>Currency Converter</span>
+            </div>
+            <!-- About Button on Left Side -->
+            <a href="#" id="about-btn" class="nav-item">About</a>
+        </div>
+
+        <div class="nav-right">
+            <!-- Theme Toggle -->
+            <button id="theme-toggle" class="theme-toggle">
+                <i class="fa-solid fa-moon"></i>
+            </button>
+        </div>
+    </nav>
+
+    <div class="page-wrapper">
+        <div class="container">
+            <h2>Currency Converter</h2>
+            <p class="subtitle">Live exchange rates, instantly</p>
+            <form>
+                <div class="amount">
+                    <p>Enter Amount</p>
+                    <input value="100" type="text">
+                </div>
+                <div class="dropdown">
+                    <div class="from">
+                        <p>From</p>
+                        <div class="select-container">
+                            <img src="https://flagsapi.com/US/flat/64.png">
+                            <select name="from"></select>
+                        </div>
+                    </div>
+                    
+                    <i class="fa-solid fa-arrow-right-arrow-left swap-icon"></i>
+                    
+                    <div class="to">
+                        <p>To</p>
+                        <div class="select-container">
+                            <img src="https://flagsapi.com/IN/flat/64.png">
+                            <select name="to"></select>
+                        </div>
+                    </div>
+                </div>
+                <div class="msg">1 USD = 80 INR</div>
+                <button>Get Exchange Rate</button>
+            </form>
+            <p class="footer-note">Rates update in real-time via API</p>
+        </div>
+    </div>
+
+    <!-- About Pop-up Modal (English Content) -->
+    <div id="about-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h2>About Currency Converter</h2>
+            <p>
+                This Currency Converter application is designed to convert currencies from all around the world in real-time using up-to-date exchange rates.
+            </p>
+            <ul>
+                <li><strong>Live Exchange Rates:</strong> Fetches accurate, real-time rates directly via exchange rate API.</li>
+                <li><strong>Quick Currency Swap:</strong> Swap origin and target currencies instantly with a single click.</li>
+                <li><strong>Responsive & Dark Mode:</strong> Fully responsive design with seamless dark mode support.</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- JavaScript Files -->
+    <script src="code.js"></script>
+    <script src="second.js"></script>
+</body>
+
+</html>
